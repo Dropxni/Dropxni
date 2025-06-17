@@ -10,11 +10,11 @@
 
 ### 🚀 Sobre mí
 
-- 🎓 Técnico Superior Universitario en Tecnologías de la Información.
+- 🎓 Estudiante de TSU en Tecnologías de la Información.
 - 🧾 Desarrollo de sistemas POS con Rust y MySQL.
 - 📱 App móvil híbrida para pedidos e inventario con Firebase.
 - 💡 Plataforma educativa con Angular 19 y componentes standalone.
-- 🐗 Cofundador de **Tejones Dev**, software rústico pero con colmillo.
+- 🐗 Fundador de **Tejones Dev**, software rústico pero con colmillo.
 
 ---
 
