@@ -33,7 +33,8 @@
 <table align="center">
   <tr>
     <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-plain.svg" width="40" height="40" alt="Rust"/><br/>Rust
+      <img src="https://imgs.search.brave.com/qqoxqBQihOFd9jqnQtGsP_N5hVFofBO1g7Pi4RY4gu0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMubHRyZGlnaXRh/bHNvbHV0aW9ucy5j/b20vYmxvZy9pbWFn/ZXMvMTI0ODMyLXJ1/c3QtaW1hZ2UtLmpw/Zw" width="40" height="40" alt="Rust"/>
+alt="Rust"/><br/>Rust
     </td>
     <td align="center" width="100">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" width="40" height="40" alt="Angular"/><br/>Angular
@@ -63,12 +64,18 @@
 
 ---
 
-### 📊 Estadísticas de GitHub
+### 📈 Estadísticas de actividad
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dropxni&show_icons=true&theme=tokyonight&count_private=true" width="450"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dropxni&theme=tokyonight" width="400"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Dropxni&theme=tokyonight&hide_border=true" width="420" alt="GitHub Streak"/>
 </p>
+
+### 🔤 Lenguajes más utilizados
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dropxni&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="420" alt="Top Languages"/>
+</p>
+
 
 ---
 
