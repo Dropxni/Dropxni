@@ -1,100 +1,190 @@
-<h1 align="center">Hola, soy Manuel Ambrosio 👋</h1>
+# 👋 ¡Hola! Soy Manuel Ambrosio
 
-<p align="center">
-  <b>Rust · Angular · Flutter · Firebase</b><br/>
-  <i>Desarrollador enfocado en crear soluciones funcionales y con impacto.</i><br/>
-  <i>CraftDevs | UTVCO | Oaxaca, México 🇲🇽</i>
-</p>
+<div align="center">
+  
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Desarrollador+Full+Stack;Rust+%7C+Angular+%7C+Flutter+%7C+Firebase;Creando+soluciones+con+impacto)](https://git.io/typing-svg)
 
----
+  **🚀 Desarrollador enfocado en crear soluciones funcionales y con impacto**
+  
+  `CraftDevs` • `UTVCO` • `Oaxaca, México` 🇲🇽
 
-### 🚀 Perfil profesional
+  [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=firefox&logoColor=white)]()
+  [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:dropxni@icloud.com)
+  [![CraftDevs](https://img.shields.io/badge/CraftDevs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CraftDevs)
 
-- 🎓 Estudiante de TSU en Tecnologías de la Información.
-- 🛠️ Desarrollo de sistemas POS eficientes con **Rust** y **MySQL**.
-- 📲 Aplicaciones móviles híbridas con autenticación por roles, QR y control de inventario.
-- 🧠 Frontend profesional en **Angular 19** con arquitectura standalone y componentes reusables.
-- 🐗 Fundador de **Tejones Dev**, una iniciativa de software rústico, robusto y con enfoque local.
+</div>
 
 ---
 
-### 💼 ¿Qué puedo construir?
+## 🎯 Sobre mí
 
-- Sistemas de venta con lógica transaccional y control de stock.
-- Apps móviles híbridas para logística y pedidos.
-- Dashboards administrativos con filtros, tablas y UX profesional.
-- APIs REST seguras, validadas y documentadas.
-- Integración backend–frontend en tiempo real con bases de datos relacionales o servicios en la nube.
+```rust
+struct Developer {
+    name: String,
+    role: String,
+    location: String,
+    languages: Vec<String>,
+    focus: Vec<String>,
+}
+
+impl Developer {
+    fn new() -> Self {
+        Developer {
+            name: "Manuel Ambrosio".to_string(),
+            role: "Full Stack Developer".to_string(),
+            location: "Oaxaca, México 🇲🇽".to_string(),
+            languages: vec!["Rust", "TypeScript", "Dart", "SQL"],
+            focus: vec!["Performance", "UX/UI", "Clean Architecture"],
+        }
+    }
+}
+```
+
+- 🎓 **Estudiante** de TSU en Tecnologías de la Información
+- 🛠️ **Especialista** en sistemas POS eficientes con **Rust** y **MySQL**
+- 📱 **Desarrollador** de aplicaciones móviles híbridas con autenticación avanzada
+- 🎨 **Frontend** profesional en **Angular 19** con arquitectura standalone
+- 🐗 **Fundador** de **Tejones Dev** - Software rústico, robusto y local
 
 ---
 
-### 🛠️ Tecnologías y herramientas
+## 💼 ¿Qué puedo construir para ti?
 
-<table align="center">
-  <tr>
-    <td align="center" width="100">
-      <img src="https://rustcc.cn/article?id=dfa13732-ce5f-4ba1-be04-af8aa50def12" width="40" height="40" alt="Rust"/>
+<div align="center">
 
-alt="Rust"/><br/>Rust
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" width="40" height="40" alt="Angular"/><br/>Angular
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter"/><br/>Flutter
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" height="40" alt="Firebase"/><br/>Firebase
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL"/><br/>MySQL
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/><br/>Git
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40" alt="Figma"/><br/>Figma
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="40" height="40" alt="Ionic"/><br/>Ionic
-    </td>
-  </tr>
+| 🏪 **Sistemas de Venta** | 📱 **Apps Móviles** | 🎛️ **Dashboards** | 🔗 **APIs REST** |
+|:---:|:---:|:---:|:---:|
+| Lógica transaccional | Logística y pedidos | UX profesional | Seguras y documentadas |
+| Control de inventario | Autenticación por roles | Filtros avanzados | Validación robusta |
+| Reportes en tiempo real | Escaneo QR | Tablas interactivas | Integración completa |
+
+</div>
+
+---
+
+## 🛠️ Stack Tecnológico
+
+<div align="center">
+
+### **Backend & Systems**
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+### **Frontend & Mobile**
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+
+### **Tools & Design**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+</div>
+
+---
+
+## 📊 Estadísticas de GitHub
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%">
+
+### 🔥 Racha de Commits
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Dropxni&theme=tokyonight&hide_border=true&border_radius=10&card_width=400)](https://git.io/streak-stats)
+
+</td>
+<td width="50%">
+
+### 📈 Estadísticas Generales
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dropxni&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&card_width=400)](https://github.com/anuraghazra/github-readme-stats)
+
+</td>
+</tr>
 </table>
 
----
+### 💻 Lenguajes más utilizados
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Dropxni&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&card_width=600&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
 
-### 📈 Estadísticas de actividad
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Dropxni&theme=tokyonight&hide_border=true" width="420" alt="GitHub Streak"/>
-</p>
-
-### 🔤 Lenguajes más utilizados
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dropxni&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="420" alt="Top Languages"/>
-</p>
-
+</div>
 
 ---
 
-### 🗺️ 3D Contribution Heatmap
+## 🎨 3D Contribution Graph
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dropxni/Dropxni/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub Contribution Heatmap"/>
-</p>
+<div align="center">
 
----
+[![3D Contribution Graph](https://github.com/Dropxni/Dropxni/blob/main/profile-3d-contrib/profile-night-rainbow.svg)](https://github.com/Dropxni/Dropxni/blob/main/profile-3d-contrib/profile-night-rainbow.svg)
 
-### 📫 Contacto
-
-- 💼 Organización: [CraftDevs](https://github.com/CraftDevs)
-- ✉️ Email: dropxni@icloud.com
-- 🌐 Portafolio: *[En desarrollo]*
+</div>
 
 ---
 
-> “El código bien pensado no solo resuelve problemas, también deja huella.”  
-> — *Manuel Ambrosio*
+## 🏆 Logros y Certificaciones
+
+<div align="center">
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=Dropxni&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+---
+
+## 🌟 Proyectos Destacados
+
+<div align="center">
+
+[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Dropxni&repo=proyecto-ejemplo&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/Dropxni/proyecto-ejemplo)
+[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Dropxni&repo=otro-proyecto&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/Dropxni/otro-proyecto)
+
+</div>
+
+---
+
+## 📈 Actividad Reciente
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Dropxni&theme=tokyo-night&hide_border=true&border_radius=15)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+---
+
+## 💬 Contacto y Colaboración
+
+<div align="center">
+
+### 🤝 ¿Tienes un proyecto en mente?
+
+**Estoy disponible para colaborar en proyectos innovadores**
+
+[![Email](https://img.shields.io/badge/📧_dropxni@icloud.com-0078D4?style=for-the-badge)](mailto:dropxni@icloud.com)
+[![Organization](https://img.shields.io/badge/🏢_CraftDevs-181717?style=for-the-badge)](https://github.com/CraftDevs)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio_(En_desarrollo)-FF6B35?style=for-the-badge)]()
+
+</div>
+
+---
+
+<div align="center">
+
+### 💭 Filosofía de Desarrollo
+
+> *"El código bien pensado no solo resuelve problemas, también deja huella."*
+> 
+> **— Manuel Ambrosio**
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Dropxni&color=FF6B35&style=for-the-badge&label=VISITAS+AL+PERFIL)
+
+---
+
+⭐ **¡Dale una estrella a mis repositorios si te parecen útiles!** ⭐
+
+</div>
