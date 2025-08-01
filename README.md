@@ -1,24 +1,34 @@
 <h1 align="center">Hola, soy Manuel Ambrosio 👋</h1>
 
 <p align="center">
-  <b>Rust | Angular | Flutter | Firebase</b><br/>
-  <i>Desarrollador enfocado en soluciones reales, eficientes y con impacto.</i><br/>
-  <i>Tejones Dev 🐗 | UTVCO | Oaxaca 🇲🇽</i>
+  <b>Rust · Angular · Flutter · Firebase</b><br/>
+  <i>Desarrollador enfocado en crear soluciones funcionales y con impacto.</i><br/>
+  <i>Tejones Dev 🐗 | UTVCO | Oaxaca, México 🇲🇽</i>
 </p>
 
 ---
 
-### 🚀 Sobre mí
+### 🚀 Perfil profesional
 
 - 🎓 Estudiante de TSU en Tecnologías de la Información.
-- 🧾 Desarrollo de sistemas POS con Rust y MySQL.
-- 📱 App móvil híbrida para pedidos e inventario con Firebase.
-- 💡 Plataforma educativa con Angular 19 y componentes standalone.
-- 🐗 Fundador de **Tejones Dev**, software rústico pero con colmillo.
+- 🛠️ Desarrollo de sistemas POS eficientes con **Rust** y **MySQL**.
+- 📲 Aplicaciones móviles híbridas para pedidos e inventario con **Firebase**.
+- 🧠 Frontend profesional en **Angular 19** con arquitectura moderna (standalone components).
+- 🐗 Fundador de **Tejones Dev**, una iniciativa de software rústico, robusto y con enfoque local.
 
 ---
 
-### 🔧 Tecnologías y herramientas
+### 💼 ¿Qué puedo construir?
+
+- Sistemas de punto de venta con lógica transaccional y control de stock.
+- Apps móviles híbridas con autenticación por roles y escaneo QR.
+- Dashboards administrativos con diseño UI/UX fluido y productivo.
+- Integración backend–frontend en tiempo real con bases de datos relacionales o servicios en la nube.
+- Arquitectura modular, validaciones estrictas y control de errores profesional.
+
+---
+
+### 🛠️ Tecnologías y herramientas
 
 ![Rust](https://img.shields.io/badge/-Rust-000?style=flat&logo=rust)
 ![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat&logo=angular&logoColor=white)
@@ -31,20 +41,7 @@
 
 ---
 
-### 📌 Proyectos destacados
-
-- 🧾 **Sistema POS (Rust + MySQL)**  
-  Gestión de ventas, productos, stock y tickets de forma eficiente.
-
-- 📦 **App de pedidos híbrida**  
-  Login por rol (cliente/repartidor), pedidos con QR y control de inventario.
-
-- 📚 **Plataforma de cursos**  
-  Diseño profesional, filtro avanzado y experiencia fluida en Angular.
-
----
-
-### 📈 GitHub Stats y Commits
+### 📊 Estadísticas de GitHub
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Dropxni&show_icons=true&theme=tokyonight&count_private=true" width="450"/>
@@ -53,22 +50,21 @@
 
 ---
 
-### 🗺️ 3D Contribution Heatmap
+### 🌍 Heatmap de contribuciones
 
-![3D GitHub Contribution](https://github.com/Dropxni/Dropxni/blob/main/profile-3d-contrib/profile-night-rainbow.svg)
+<p align="center">
+  <img src="https://github.com/Dropxni/Dropxni/blob/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub Contribution Heatmap"/>
+</p>
 
 ---
 
 ### 📫 Contacto
 
-- 🐗 Proyecto: [Tejones Dev (en construcción)](https://github.com/TejonesDev)
+- 🐗 Organización: [Tejones Dev](https://github.com/TejonesDev)
 - ✉️ Email: dropxni@icloud.com
-- 🌐 Portafolio: *[Próximamente]*
+- 🌐 Portafolio: *[En desarrollo]*
 
 ---
 
 > “El código bien pensado no solo resuelve problemas, también deja huella.”  
 > — *Manuel Ambrosio*
-
-
-
