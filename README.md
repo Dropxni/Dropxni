@@ -2,7 +2,7 @@
 
 <div align="center">
   
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Desarrollador+Full+Stack;Rust+%7C+Angular+%7C+Flutter+%7C+Firebase;Creando+soluciones+con+impacto)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Desarrollador+Full+Stack;Rust+%7C+Angular+%7C+Flutter+%7C+Firebase;Creando+soluciones+con+impacto;)](https://git.io/typing-svg)
 
   **🚀 Desarrollador enfocado en crear soluciones funcionales y con impacto**
   
@@ -137,9 +137,6 @@ impl Developer {
 ## 🌟 Proyectos Destacados
 
 <div align="center">
-
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Dropxni&repo=proyecto-ejemplo&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/Dropxni/proyecto-ejemplo)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Dropxni&repo=otro-proyecto&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/Dropxni/otro-proyecto)
 
 </div>
 
