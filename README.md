@@ -2,7 +2,7 @@
 
 <div align="center">
   
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Desarrollador+Full+Stack;Rust+%7C+Angular+%7C+Flutter+%7C+Firebase;Creando+soluciones+con+impacto;)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Desarrollador+Full+Stack;Creando+soluciones+con+impacto;)](https://git.io/typing-svg)
 
   **🚀 Desarrollador enfocado en crear soluciones funcionales y con impacto**
   
@@ -118,7 +118,7 @@ impl Developer {
 
 <div align="center">
 
-![3D Contribution Graph](https://raw.githubusercontent.com/TU-USUARIO/TU-USUARIO/main/profile-3d-contrib/profile-night-rainbow.svg)
+![3D Contribution Graph](https://raw.githubusercontent.com/Dropxni/Dropxni/main/profile-3d-contrib/profile-night-rainbow.svg)
 
 </div>
 
