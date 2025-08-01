@@ -2,9 +2,8 @@
 
 <div align="center">
   
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Desarrollador+Full+Stack;Rust+%7C+Angular+%7C+Flutter+%7C+Firebase;Creando+soluciones+con+impacto)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Desarrollador+Full+Stack;Creando+soluciones+con+impacto)](https://git.io/typing-svg)
 
-  **🚀 Desarrollador enfocado en crear soluciones funcionales y con impacto**
   
   `CraftDevs` • `UTVCO` • `Oaxaca, México` 🇲🇽
 
@@ -23,6 +22,7 @@ struct Developer {
     name: String,
     role: String,
     location: String,
+    education: String,
     languages: Vec<String>,
     focus: Vec<String>,
 }
@@ -33,18 +33,12 @@ impl Developer {
             name: "Manuel Ambrosio".to_string(),
             role: "Full Stack Developer".to_string(),
             location: "Oaxaca, México 🇲🇽".to_string(),
+            education: "TSU en Tecnologías de la Información - UTVCO".to_string(),
             languages: vec!["Rust", "TypeScript", "Dart", "SQL"],
             focus: vec!["Performance", "UX/UI", "Clean Architecture"],
         }
     }
 }
-```
-
-- 🎓 **Estudiante** de TSU en Tecnologías de la Información
-- 🛠️ **Especialista** en sistemas POS eficientes con **Rust** y **MySQL**
-- 📱 **Desarrollador** de aplicaciones móviles híbridas con autenticación avanzada
-- 🎨 **Frontend** profesional en **Angular 19** con arquitectura standalone
-- 🐗 **Fundador** de **Tejones Dev** - Software rústico, robusto y local
 
 ---
 
@@ -107,9 +101,6 @@ impl Developer {
 </tr>
 </table>
 
-### 💻 Lenguajes más utilizados
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Dropxni&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&card_width=600&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
-
 </div>
 
 ---
@@ -137,9 +128,6 @@ impl Developer {
 ## 🌟 Proyectos Destacados
 
 <div align="center">
-
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Dropxni&repo=proyecto-ejemplo&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/Dropxni/proyecto-ejemplo)
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Dropxni&repo=otro-proyecto&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/Dropxni/otro-proyecto)
 
 </div>
 
