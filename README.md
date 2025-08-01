@@ -33,7 +33,8 @@
 <table align="center">
   <tr>
     <td align="center" width="100">
-      <img src="https://imgs.search.brave.com/qqoxqBQihOFd9jqnQtGsP_N5hVFofBO1g7Pi4RY4gu0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMubHRyZGlnaXRh/bHNvbHV0aW9ucy5j/b20vYmxvZy9pbWFn/ZXMvMTI0ODMyLXJ1/c3QtaW1hZ2UtLmpw/Zw" width="40" height="40" alt="Rust"/>
+      <img src="https://rustcc.cn/article?id=dfa13732-ce5f-4ba1-be04-af8aa50def12" width="40" height="40" alt="Rust"/>
+
 alt="Rust"/><br/>Rust
     </td>
     <td align="center" width="100">
