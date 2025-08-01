@@ -3,7 +3,7 @@
 <p align="center">
   <b>Rust · Angular · Flutter · Firebase</b><br/>
   <i>Desarrollador enfocado en crear soluciones funcionales y con impacto.</i><br/>
-  <i>Tejones Dev 🐗 | UTVCO | Oaxaca, México 🇲🇽</i>
+  <i>CraftDevs | UTVCO | Oaxaca, México 🇲🇽</i>
 </p>
 
 ---
@@ -12,32 +12,54 @@
 
 - 🎓 Estudiante de TSU en Tecnologías de la Información.
 - 🛠️ Desarrollo de sistemas POS eficientes con **Rust** y **MySQL**.
-- 📲 Aplicaciones móviles híbridas para pedidos e inventario con **Firebase**.
-- 🧠 Frontend profesional en **Angular 19** con arquitectura moderna (standalone components).
+- 📲 Aplicaciones móviles híbridas con autenticación por roles, QR y control de inventario.
+- 🧠 Frontend profesional en **Angular 19** con arquitectura standalone y componentes reusables.
 - 🐗 Fundador de **Tejones Dev**, una iniciativa de software rústico, robusto y con enfoque local.
 
 ---
 
 ### 💼 ¿Qué puedo construir?
 
-- Sistemas de punto de venta con lógica transaccional y control de stock.
-- Apps móviles híbridas con autenticación por roles y escaneo QR.
-- Dashboards administrativos con diseño UI/UX fluido y productivo.
+- Sistemas de venta con lógica transaccional y control de stock.
+- Apps móviles híbridas para logística y pedidos.
+- Dashboards administrativos con filtros, tablas y UX profesional.
+- APIs REST seguras, validadas y documentadas.
 - Integración backend–frontend en tiempo real con bases de datos relacionales o servicios en la nube.
-- Arquitectura modular, validaciones estrictas y control de errores profesional.
 
 ---
 
 ### 🛠️ Tecnologías y herramientas
 
-![Rust](https://img.shields.io/badge/-Rust-000?style=flat&logo=rust)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![Ionic](https://img.shields.io/badge/-Ionic-3880FF?style=flat&logo=ionic&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/-MySQL-00758F?style=flat&logo=mysql&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+<table align="center">
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-plain.svg" width="40" height="40" alt="Rust"/><br/>Rust
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" width="40" height="40" alt="Angular"/><br/>Angular
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter"/><br/>Flutter
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" height="40" alt="Firebase"/><br/>Firebase
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL"/><br/>MySQL
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git"/><br/>Git
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40" alt="Figma"/><br/>Figma
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" width="40" height="40" alt="Ionic"/><br/>Ionic
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -50,17 +72,17 @@
 
 ---
 
-### 🌍 Heatmap de contribuciones
+### 🗺️ 3D Contribution Heatmap
 
 <p align="center">
-  <img src="https://github.com/Dropxni/Dropxni/blob/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub Contribution Heatmap"/>
+  <img src="https://raw.githubusercontent.com/Dropxni/Dropxni/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub Contribution Heatmap"/>
 </p>
 
 ---
 
 ### 📫 Contacto
 
-- 🐗 Organización: [Tejones Dev](https://github.com/TejonesDev)
+- 💼 Organización: [CraftDevs](https://github.com/CraftDevs)
 - ✉️ Email: dropxni@icloud.com
 - 🌐 Portafolio: *[En desarrollo]*
 
