@@ -118,7 +118,7 @@ impl Developer {
 
 <div align="center">
 
-[![3D Contribution Graph](https://github.com/Dropxni/Dropxni/blob/main/profile-3d-contrib/profile-night-rainbow.svg)](https://github.com/Dropxni/Dropxni/blob/main/profile-3d-contrib/profile-night-rainbow.svg)
+![3D Contribution Graph](https://raw.githubusercontent.com/TU-USUARIO/TU-USUARIO/main/profile-3d-contrib/profile-night-rainbow.svg)
 
 </div>
 
