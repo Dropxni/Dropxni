@@ -1,32 +1,61 @@
-name: Generate contribution snake
+# Generates the profile images (contribution snake + stats cards)
+# and publishes them to the orphan `output` branch, so `main` stays free
+# of automated commits. README.md embeds them from raw.githubusercontent.com.
+name: Profile assets
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 6 * * *" # daily, 00:00 in Oaxaca (UTC-6)
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: write # required to push the `output` branch
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: Platane/snk/svg-only@v3
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Dropxni
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?palette=github-light&color_snake=%23FF6B35
             dist/github-snake-dark.svg?palette=github-dark&color_snake=%23FF6B35
-      - name: Publish SVGs to output branch
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide=stars&hide_rank=true&hide_border=true&bg_color=00000000&title_color=FF6B35&icon_color=FF6B35&text_color=8B949E&card_width=400
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=FF6B35&text_color=8B949E&card_width=400
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Publish to output branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
         run: |
-          mkdir -p "$RUNNER_TEMP/snk-output"
-          cp dist/github-snake.svg "$RUNNER_TEMP/snk-output/"
-          cp dist/github-snake-dark.svg "$RUNNER_TEMP/snk-output/"
-          git switch --orphan output
-          cp "$RUNNER_TEMP/snk-output/github-snake.svg" .
-          cp "$RUNNER_TEMP/snk-output/github-snake-dark.svg" .
-          git add github-snake.svg github-snake-dark.svg
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update contribution snake"
-          git push --force origin output
+          cd dist
+          git init --quiet --initial-branch=output
+          git add github-snake.svg github-snake-dark.svg stats.svg top-langs.svg
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit --quiet -m "Update profile assets"
+          git push --force --quiet \
+            "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" output
